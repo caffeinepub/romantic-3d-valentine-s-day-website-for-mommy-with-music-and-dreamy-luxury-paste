@@ -1,0 +1,19 @@
+{
+  "frontend/src/index.css": "Global styles with dreamy pastel luxury OKLCH color palette (warm blush, champagne, cream, rose gold), custom fonts (Cormorant Garamond, Playfair Display), and utility classes for frosted glass effects and luxury glows with proper opacity syntax.",
+  "frontend/tailwind.config.js": "Extended Tailwind configuration with luxury design tokens, custom animations (float, pulse-glow, fade-in), shadow utilities, and serif/display font families for the romantic Valentine theme.",
+  "frontend/src/App.tsx": "Main application component orchestrating the Valentine's experience with state management for journey progression, music control, hero/3D canvas/narrative overlay rendering, and transition effects.",
+  "frontend/src/components/valentine/BeatData.ts": "Content module exporting narrative beats with romantic messages addressed to \"mommy\" covering appreciation, love depth, and commitment across four story sections.",
+  "frontend/src/components/valentine/Hero.tsx": "Landing hero component with Valentine's greeting, decorative filigree corners, gradient overlays, and prominent CTA button to begin the romantic 3D journey.",
+  "frontend/src/components/valentine/NarrativeOverlay.tsx": "Frosted glass overlay displaying romantic narrative beats with animated text, navigation controls, and progression through the love story.",
+  "frontend/src/components/valentine/ControlsBar.tsx": "Music control bar with play/pause, mute/unmute, and volume slider in a frosted glass container positioned in the top-right corner.",
+  "frontend/src/components/valentine/TransitionLayer.tsx": "Animated transition overlay with loading spinner and message shown between hero and main 3D experience.",
+  "frontend/src/components/three/ValentineCanvas.tsx": "React Three Fiber Canvas wrapper configuring the WebGL renderer, camera settings, and mounting the Valentine 3D scene.",
+  "frontend/src/components/three/ValentineScene.tsx": "Main 3D scene composition with lighting setup (ambient, point, spot), fog atmosphere, environment preset, and all romantic 3D elements (hearts, particles, roses).",
+  "frontend/src/components/three/CameraRig.tsx": "Dynamic camera controller providing gentle idle movement pre-start and beat-responsive animated camera positions with smooth lerping during the experience.",
+  "frontend/src/components/three/FloatingHearts.tsx": "3D floating heart meshes using extruded heart shapes with pulsing animation, vertical floating motion, and gentle rotation.",
+  "frontend/src/components/three/HeartParticles.tsx": "Particle system using the heart-particles texture with 100 drifting particles, additive blending, and continuous floating animation, now using proper BufferGeometry construction with setAttribute.",
+  "frontend/src/components/three/RoseDecal.tsx": "Rose billboard elements using the rose-decal texture, positioned in a circular arrangement with progressive fade-in based on narrative beat progression.",
+  "frontend/src/hooks/useBackgroundMusic.ts": "Custom hook managing HTMLAudioElement for background music with play/pause, volume control, mute toggle, and autoplay-safe behavior.",
+  "frontend/src/hooks/useQueries.ts": "Minimal queries file as no backend data fetching is required for this client-side romantic experience.",
+  "frontend/index.html": "HTML entry point with updated title \"Happy Valentine's Day, Mommy ♥\" and meta description for the romantic experience."
+}

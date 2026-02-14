@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Create a creative, romantic 3D Valentine’s Day website personalized for \"mommy\", with elegant luxury styling, dreamy pastel palette, romantic 3D elements, and romantic background music.",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Dreamy luxury pastel Valentine background with soft bokeh, subtle glitter, and elegant gradients (valentine-hero-bg.dim_1920x1080.png)\n- Seamless heart particle sprite sheet look (single image with multiple small heart shapes on transparent background) (heart-particles.dim_1024x1024.png)\n- Elegant rose illustration on transparent background, minimal luxury style (rose-decal.dim_1024x1024.png)\n- Ornamental gold filigree corner frame elements on transparent background (filigree-corners.dim_1024x1024.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-single-page-3d-valentine-s-day-website-experience-react-three-js-via-react-three-fiber-that-displays-a-romantic-creative-narrative-addressed-to-mommy-including-heartfelt-english-messaging-about-her-importance-and-how-much-the-author-loves-her",
+      "title": "Create a single-page 3D Valentine’s Day website experience (React + Three.js via React Three Fiber) that displays a romantic, creative narrative addressed to “mommy”, including heartfelt English messaging about her importance and how much the author loves her.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-an-elegant-luxury-visual-theme-with-a-dreamy-pastel-palette-avoid-blue-purple-heavy-defaults-and-consistent-typography-spacing-and-ui-styling-across-the-entire-experience",
+      "title": "Implement an elegant, luxury visual theme with a dreamy pastel palette (avoid blue/purple-heavy defaults) and consistent typography, spacing, and UI styling across the entire experience.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-multiple-romantic-3d-elements-and-effects-in-the-scene-e-g-floating-hearts-rose-flower-shapes-sparkles-particles-subtle-fog-bloom-like-glow-gentle-animations-arranged-to-feel-immersive-and-romantic",
+      "title": "Add multiple romantic 3D elements and effects in the scene (e.g., floating hearts, rose/flower shapes, sparkles/particles, subtle fog/bloom-like glow, gentle animations), arranged to feel immersive and romantic.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-include-romantic-background-music-using-a-bundled-audio-file-and-provide-user-controls-play-pause-volume-autoplay-must-respect-browser-policies-start-after-a-user-interaction-if-required",
+      "title": "Include romantic background music using a bundled audio file and provide user controls (play/pause + volume). Autoplay must respect browser policies (start after a user interaction if required).",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-polished-landing-hero-moment-with-a-clear-valentine-s-headline-and-a-prominent-call-to-action-e-g-start-the-journey-that-transitions-the-user-into-the-3d-romantic-experience",
+      "title": "Add a polished landing/hero moment with a clear Valentine’s headline and a prominent call-to-action (e.g., “Start the Journey”) that transitions the user into the 3D romantic experience.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-and-render-the-required-generated-images-as-static-frontend-assets-stored-under-frontend-public-assets-generated-and-use-them-in-the-ui-3d-presentation-where-appropriate-e-g-background-panels-decals-subtle-overlays",
+      "title": "Add and render the required generated images as static frontend assets stored under frontend/public/assets/generated, and use them in the UI/3D presentation where appropriate (e.g., background panels, decals, subtle overlays).",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Build a creative romantic 3D Valentine’s Day website experience",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Personalize content to \"mommy\" with heartfelt messaging about her importance and love",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Use an elegant luxury visual design with a dreamy pastel color palette",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Add many romantic 3D elements (e.g., hearts, flowers, particles, dreamy effects)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Include romantic background music on the website",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "3d",
+  "projectName": "Romantic 3D Valentine’s Day Website for “mommy” with Music and Dreamy Luxury Pastel Theme",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

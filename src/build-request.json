@@ -1,0 +1,133 @@
+{
+  "kind": "build_request",
+  "title": "Romantic 3D Valentine’s Day Website for “mommy” with Music and Dreamy Luxury Pastel Theme",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a single-page 3D Valentine’s Day website experience (React + Three.js via React Three Fiber) that displays a romantic, creative narrative addressed to “mommy”, including heartfelt English messaging about her importance and how much the author loves her.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Make a 3d website for love of my life wishing her happy valentine's day telling her importance in my life make it really creative and romantic Her name is mommy"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Opening view clearly addresses the recipient as “mommy” and includes a Valentine’s Day greeting in English.",
+        "The page contains multiple sections or beats (e.g., intro, appreciation, love/commitment, closing) with readable, well-formatted text.",
+        "All user-facing text is in English and is romantic/heartfelt (no placeholder lorem ipsum)."
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Implement an elegant, luxury visual theme with a dreamy pastel palette (avoid blue/purple-heavy defaults) and consistent typography, spacing, and UI styling across the entire experience.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "make it elegant luxury with dreamy pastel combined"
+        ]
+      },
+      "acceptanceCriteria": [
+        "A coherent theme is applied consistently (colors, typography, surfaces, buttons, overlays).",
+        "The palette reads as dreamy pastel + luxury (soft gradients, subtle glow, refined contrast) without relying on blue/purple as the primary scheme.",
+        "Text remains accessible and legible over 3D/animated backgrounds (e.g., via frosted-glass panels or gradient scrims)."
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Add multiple romantic 3D elements and effects in the scene (e.g., floating hearts, rose/flower shapes, sparkles/particles, subtle fog/bloom-like glow, gentle animations), arranged to feel immersive and romantic.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "add many romantic 3d elements"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The 3D scene contains more than one distinct romantic element type (e.g., hearts + particles + flowers).",
+        "Elements are animated smoothly (floating, drifting, pulsing) without severe performance issues on a typical laptop browser.",
+        "Camera/scene composition supports the narrative (e.g., animated reveal, scroll-based progression, or guided transitions)."
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Include romantic background music using a bundled audio file and provide user controls (play/pause + volume). Autoplay must respect browser policies (start after a user interaction if required).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "use any romantic music"
+        ]
+      },
+      "acceptanceCriteria": [
+        "A romantic music track is included as a local static asset (not streamed from an external service).",
+        "UI includes play/pause control and volume control; music state is clearly indicated.",
+        "If autoplay is blocked, the site prompts the user to start music with a clear action; no console errors due to autoplay policy."
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Add a polished landing/hero moment with a clear Valentine’s headline and a prominent call-to-action (e.g., “Start the Journey”) that transitions the user into the 3D romantic experience.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Make a 3d website ... really creative and romantic"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The first screen includes a headline greeting and the recipient name “mommy”.",
+        "A primary CTA triggers an obvious transition into the main 3D experience (camera move, scene fade-in, or section navigation).",
+        "The hero layout looks intentional and premium (aligned, balanced spacing, consistent font pairing)."
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Add and render the required generated images as static frontend assets stored under frontend/public/assets/generated, and use them in the UI/3D presentation where appropriate (e.g., background panels, decals, subtle overlays).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Generated images exist in frontend/public/assets/generated with the exact filenames specified in imageRequirements.required.",
+        "The site visibly uses these images (e.g., hero background, subtle heart/rose overlays) without routing image delivery through the backend.",
+        "Images are optimized for display (no stretching artifacts; preserved aspect ratios)."
+      ]
+    }
+  ],
+  "constraints": [
+    "Frontend must not modify files under the immutable paths: frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useInternetIdentity.tsx, frontend/src/hooks/useActor.ts, frontend/src/main.tsx, frontend/src/components/ui (compose existing components instead).",
+    "Backend must remain a single Motoko actor in backend/main.mo; only add backend logic if strictly necessary for the Valentine website experience.",
+    "All user-facing text must be in English.",
+    "Do not rely on external databases, external auth providers, or external music streaming services."
+  ],
+  "nonGoals": [
+    "User accounts or login (including Internet Identity).",
+    "Payments, subscriptions, or e-commerce.",
+    "Chat, messaging, or real-time multiplayer features.",
+    "Integration with external social media APIs or external media hosting."
+  ],
+  "imageRequirements": {
+    "required": [
+      "Dreamy luxury pastel Valentine background with soft bokeh, subtle glitter, and elegant gradients (valentine-hero-bg.dim_1920x1080.png)",
+      "Seamless heart particle sprite sheet look (single image with multiple small heart shapes on transparent background) (heart-particles.dim_1024x1024.png)",
+      "Elegant rose illustration on transparent background, minimal luxury style (rose-decal.dim_1024x1024.png)",
+      "Ornamental gold filigree corner frame elements on transparent background (filigree-corners.dim_1024x1024.png)"
+    ],
+    "edits": []
+  }
+}

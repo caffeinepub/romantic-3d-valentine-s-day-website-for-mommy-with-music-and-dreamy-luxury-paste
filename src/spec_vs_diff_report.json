@@ -1,0 +1,80 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-14T06:32:36.620Z",
+  "summary": "The diff adds a React single-page Valentine experience with a Hero screen, narrative beats addressed to “mommy”, a React Three Fiber scene (floating hearts, heart particles, rose decals, fog, camera rig), and a background-music hook with play/pause and volume controls. However, the required generated image assets and the bundled music file are not evidenced in the diff summary, and several unrequested/auth-related and external-link features appear to have been added.",
+  "missing_requirements": [
+    {
+      "id": "REQ-6",
+      "requirement": "Add the required generated images as static frontend assets under frontend/public/assets/generated with exact filenames, and visibly use them in the UI/3D presentation.",
+      "reason": "While code references the required image filenames via /assets/generated/... paths, the diff summary does not show the actual image files being added under frontend/public/assets/generated, so their existence cannot be verified from the provided changes.",
+      "evidence": [
+        "frontend/src/components/valentine/Hero.tsx",
+        "frontend/src/components/three/HeartParticles.tsx",
+        "frontend/src/components/three/RoseDecal.tsx"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "requirement": "Include romantic background music using a bundled local audio file (static asset) and provide controls.",
+      "reason": "The code references a local audio path (/assets/audio/romantic-theme.mp3) and implements controls, but the diff summary does not show the audio file being added as a bundled static asset, so this requirement cannot be fully verified from the provided changes.",
+      "evidence": [
+        "frontend/src/App.tsx",
+        "frontend/src/hooks/useBackgroundMusic.ts"
+      ]
+    }
+  ],
+  "hallucinated_features": [
+    {
+      "description": "Internet Identity authentication scaffolding (provider + hooks + actor creation tied to identity), despite user accounts/login being a non-goal.",
+      "reason": "The build request explicitly lists user accounts/login (including Internet Identity) as a non-goal, but the diff includes an InternetIdentityProvider and hooks that manage identity and authenticated actor creation.",
+      "evidence": [
+        "frontend/src/main.tsx",
+        "frontend/src/hooks/useInternetIdentity.ts",
+        "frontend/src/hooks/useActor.ts"
+      ]
+    },
+    {
+      "description": "Outbound promotional footer link to caffeine.ai with UTM parameters.",
+      "reason": "Not requested by any requirement; adds an external link/branding element to the Valentine experience.",
+      "evidence": [
+        "frontend/src/App.tsx"
+      ]
+    },
+    {
+      "description": "External Google Fonts import.",
+      "reason": "Not requested by requirements; adds a dependency on an external resource for fonts.",
+      "evidence": [
+        "frontend/src/index.css"
+      ]
+    }
+  ],
+  "confidence": 0.74,
+  "changed_files": [
+    "all_files_summary.json",
+    "backend/main.mo",
+    "frontend-file-summaries.txt",
+    "frontend/index.css",
+    "frontend/index.html",
+    "frontend/src/App.tsx",
+    "frontend/src/components/three/CameraRig.tsx",
+    "frontend/src/components/three/FloatingHearts.tsx",
+    "frontend/src/components/three/HeartParticles.tsx",
+    "frontend/src/components/three/RoseDecal.tsx",
+    "frontend/src/components/three/ValentineCanvas.tsx",
+    "frontend/src/components/three/ValentineScene.tsx",
+    "frontend/src/components/valentine/BeatData.ts",
+    "frontend/src/components/valentine/ControlsBar.tsx",
+    "frontend/src/components/valentine/Hero.tsx",
+    "frontend/src/components/valentine/NarrativeOverlay.tsx",
+    "frontend/src/components/valentine/TransitionLayer.tsx",
+    "frontend/src/hooks/useActor.ts",
+    "frontend/src/hooks/useBackgroundMusic.ts",
+    "frontend/src/hooks/useInternetIdentity.ts",
+    "frontend/src/hooks/useQueries.ts",
+    "frontend/src/index.css",
+    "frontend/src/main.tsx",
+    "frontend/tailwind.config.js",
+    "project_state.json"
+  ]
+}
